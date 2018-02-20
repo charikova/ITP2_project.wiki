@@ -1,4 +1,3 @@
-# Usage
 ## Installation
 After you installation of django framework via
      
